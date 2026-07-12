@@ -55,6 +55,8 @@ The sections below organize papers and projects by where they fit in this loop.
 
 | Date | Item | Links | Stars | Status | Why It Is Included |
 | :---: | :--- | :--- | :---: | :--- | :--- |
+| 2026-07 | Agon | [arXiv:2606.24177](https://arxiv.org/abs/2606.24177), [code](https://github.com/AutoResearch-Factory/Agon) | [![Stars](https://img.shields.io/github/stars/AutoResearch-Factory/Agon?style=for-the-badge)](https://github.com/AutoResearch-Factory/Agon) | open-source | Prompt Economy treats prompt engineering as engineering and maximizes ROI via reusable loops across 10+ disciplines. |
+| 2026-06 | AutoResearch Survey | [project page](https://haizhaoyang.github.io/research/autoresearch-survey.html) | - | paper-only | Systematizes 56 autonomous research systems along 7 axes; finds most can produce research artifacts but very few can block weak results before release. |
 | 2026-06 | SciAgentArena | [arXiv:2606.12736](https://arxiv.org/abs/2606.12736) | - | benchmark | Broad science-agent benchmark across scientific tasks and scales. |
 | 2026-06 | Notes2Skills | [arXiv:2606.11897](https://arxiv.org/abs/2606.11897) | - | paper-only | Studies how research notes can become reusable agent skills. |
 | 2026-06 | AI Coding Agents in Social Science | [arXiv:2606.11456](https://arxiv.org/abs/2606.11456) | - | empirical study | Evaluates coding agents in social-science analysis workflows. |
@@ -269,6 +271,7 @@ Benchmark entries are grouped by what they evaluate. Literature discovery, deep-
 | SocSci-Repro-Bench | 2026-06 | [paper](https://arxiv.org/abs/2606.11447) | - | social-science reproduction | reproduction tasks | papers, data, analysis | reproduction success | reproducibility agents | social-science focused |
 | VirBench | 2026-06 | [paper](https://arxiv.org/abs/2606.06749) | - | virology/bioinformatics agents | tool and reasoning tasks | gget-virus | task success | biomedical agents | domain-specific |
 | BioVeil MATRIX | 2026-05 | [paper](https://arxiv.org/abs/2605.00927) | - | biomedical reasoning | biomedical tasks | curated biomedical setting | task success | biomedical agent evaluation | domain-specific |
+| PerspectiveGap | 2026-06 | [paper](https://arxiv.org/abs/2606.08878), [code](https://github.com/WhymustIhaveaname/PerspectiveGap) | [![Stars](https://img.shields.io/github/stars/WhymustIhaveaname/PerspectiveGap?style=for-the-badge)](https://github.com/WhymustIhaveaname/PerspectiveGap) | orchestration-prompt quality | role-fragment assignment plus prompt writing | 110 scenarios across 10 topologies | strict pass rate, info-leak rate | multi-agent orchestration design | not a full research-lifecycle benchmark |
 
 ### Coverage Matrix
 
@@ -295,6 +298,7 @@ Legend: `Y` = primary focus, `P` = partial/secondary coverage, `-` = not the mai
 | SciAgentArena | P | P | P | P | P | Y | P |
 | SocSci-Repro-Bench | P | - | Y | Y | - | Y | - |
 | VirBench | P | - | Y | P | - | Y | - |
+| PerspectiveGap | - | - | - | - | Y | P | - |
 
 ### How To Compare Benchmarks
 
