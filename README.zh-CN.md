@@ -264,6 +264,7 @@
 | MLRC-Bench | 2025-04 | [paper](https://arxiv.org/abs/2504.09702) | - | ML 科研能力 | 研究挑战 | ML 任务 | benchmark scores | ML 科研智能体 | 需仔细检查 ground truth |
 | PaperBench | 2025-04 | [paper](https://arxiv.org/abs/2504.01848) | - | 论文复现 | 复现 ML 论文 | 代码与论文 | reproduction success | paper-to-code 流程 | 运行成本较高 |
 | RE-Bench | 2024-11 | [paper](https://arxiv.org/abs/2411.15114) | - | 研究工程 | 工程任务 | 真实 R&D 任务 | task success | R&D 自动化 | 不以文献为中心 |
+| Bench-DoReMi | 2026-12 | [paper](https://arxiv.org/abs/2612.04093), [code](https://github.com/HeartyHaven/Bench-DoReMi) | [![Stars](https://img.shields.io/github/stars/HeartyHaven/Bench-DoReMi?style=for-the-badge)](https://github.com/HeartyHaven/Bench-DoReMi) | 机器学习模型修复 | 修复 65 个有故障的图像/文本/表格模型 | 隔离沙箱；读权重 / 写代码 / 运行模型，无梯度 | 通过率（修好故障且不伤其他输入） | 模型调试类 agent | 预印本；只含小模型 |
 | BixBench | 2025-03 | [paper](https://arxiv.org/abs/2503.00096) | - | 计算生物智能体 | 生物任务 | 生物数据/工具 | task success | 生物研究智能体 | 领域特定 |
 | SciAgentArena | 2026-06 | [paper](https://arxiv.org/abs/2606.12736) | - | 多尺度科学智能体 | 科学任务 | 多尺度科学任务 | benchmark scores | 通用科学智能体比较 | 新协议需进一步验证 |
 | SocSci-Repro-Bench | 2026-06 | [paper](https://arxiv.org/abs/2606.11447) | - | 社会科学复现 | 复现任务 | 论文、数据、分析 | reproduction success | 复现智能体 | 社会科学聚焦 |
@@ -292,6 +293,7 @@
 | ScienceAgentBench | P | - | Y | P | - | Y | - |
 | PaperBench | P | - | Y | Y | - | P | - |
 | RE-Bench | - | - | Y | P | - | P | - |
+| Bench-DoReMi | - | - | Y | - | - | P | - |
 | SciAgentArena | P | P | P | P | P | Y | P |
 | SocSci-Repro-Bench | P | - | Y | Y | - | Y | - |
 | VirBench | P | - | Y | P | - | Y | - |

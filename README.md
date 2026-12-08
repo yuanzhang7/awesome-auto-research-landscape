@@ -264,6 +264,7 @@ Benchmark entries are grouped by what they evaluate. Literature discovery, deep-
 | MLRC-Bench | 2025-04 | [paper](https://arxiv.org/abs/2504.09702) | - | ML research capability | research challenge | ML tasks | benchmark scores | ML research agents | inspect ground truth carefully |
 | PaperBench | 2025-04 | [paper](https://arxiv.org/abs/2504.01848) | - | paper reproduction | reproduce ML papers | code and papers | reproduction success | paper-to-code workflows | expensive to run |
 | RE-Bench | 2024-11 | [paper](https://arxiv.org/abs/2411.15114) | - | research engineering | engineering tasks | realistic R&D tasks | task success | R&D automation | not literature-centered |
+| Bench-DoReMi | 2026-12 | [paper](https://arxiv.org/abs/2612.04093), [code](https://github.com/HeartyHaven/Bench-DoReMi) | [![Stars](https://img.shields.io/github/stars/HeartyHaven/Bench-DoReMi?style=for-the-badge)](https://github.com/HeartyHaven/Bench-DoReMi) | ML model repair | repair 65 faulty image/text/tabular models | isolated sandbox; read weights / write code / run model, no gradients | pass rate (fault fixed, other inputs kept) | model-debugging agents | preprint; small models only |
 | BixBench | 2025-03 | [paper](https://arxiv.org/abs/2503.00096) | - | computational biology agents | biology tasks | biological data/tools | task success | biology research agents | domain-specific |
 | SciAgentArena | 2026-06 | [paper](https://arxiv.org/abs/2606.12736) | - | science agents across scales | scientific tasks | multi-scale science tasks | benchmark scores | broad science-agent comparison | new protocol should be validated |
 | SocSci-Repro-Bench | 2026-06 | [paper](https://arxiv.org/abs/2606.11447) | - | social-science reproduction | reproduction tasks | papers, data, analysis | reproduction success | reproducibility agents | social-science focused |
@@ -292,6 +293,7 @@ Legend: `Y` = primary focus, `P` = partial/secondary coverage, `-` = not the mai
 | ScienceAgentBench | P | - | Y | P | - | Y | - |
 | PaperBench | P | - | Y | Y | - | P | - |
 | RE-Bench | - | - | Y | P | - | P | - |
+| Bench-DoReMi | - | - | Y | - | - | P | - |
 | SciAgentArena | P | P | P | P | P | Y | P |
 | SocSci-Repro-Bench | P | - | Y | Y | - | Y | - |
 | VirBench | P | - | Y | P | - | Y | - |
